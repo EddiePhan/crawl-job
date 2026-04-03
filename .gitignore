@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# Database
+*.db
+*.db-journal
+*.db-wal
+
+# Exports
+exports/
+
+# Logs
+logs/
+*.log
+
+# Personal / Private
+my_cv/
+plans/
+.claude/
+
+# Upwork browser profile
+.crawl-job/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
